@@ -1,0 +1,6 @@
+@API.ProdutoRedis_HostAddress = http://localhost:5286
+
+GET {{API.ProdutoRedis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

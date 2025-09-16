@@ -1,0 +1,42 @@
+
+---
+
+## 🛡️ .gitignore para projetos .NET + Visual Studio
+
+Aqui está um `.gitignore` ideal para evitar dores de cabeça:
+
+```gitignore
+## Build results
+bin/
+obj/
+out/
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## ASP.NET Core
+appsettings.*.json
+appsettings.Development.json
+
+## Entity Framework
+Migrations/
+
+## Aspire containers
+*.db
+*.mdf
+*.ldf
+
+## Logs
+*.log
+
+## IDE folders
+.vscode/
+.idea/
+.vs/
+
+## Others
+*.DS_Store
+Thumbs.db
